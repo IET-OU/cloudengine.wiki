@@ -134,5 +134,5 @@ Your installation should now be complete and you should be able to view it at e.
 
 === Step 8: Setting up additional components that you want to use ===
 
-Please refer to the [[onfiguration]] page.
+Please refer to the [[Configuration]] page.
 
